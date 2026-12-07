@@ -110,7 +110,7 @@ namespace ApiCatalago.Controllers
 
         [HttpPost]
         [ProducesResponseType(StatusCodes.Status400BadRequest)]
-        [Authorize(Policy = "superAdminOnly", AuthenticationSchemes = JwtBearerDefaults.AuthenticationScheme)]
+       // [Authorize(Policy = "superAdminOnly", AuthenticationSchemes = JwtBearerDefaults.AuthenticationScheme)]
         [ProducesResponseType(StatusCodes.Status201Created)]
         [ProducesDefaultResponseType]
         public async Task<ActionResult<ProdutoDTO>> Post(ProdutoDTO produtoDTO)
